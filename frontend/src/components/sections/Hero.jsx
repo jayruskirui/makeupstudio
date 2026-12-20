@@ -38,8 +38,8 @@ export default function Hero() {
             initial="hidden"
             animate="show"
           >
-            <motion.p variants={item} className="text-2xl font-light tracking-wide sm:text-3xl">Welcome to Éclat</motion.p>
-            <motion.h1 variants={item} className="mt-4 text-5xl font-bold leading-[0.95] sm:text-7xl xl:text-8xl">Makeup Studio</motion.h1>
+            <motion.p variants={item} className="text-2xl font-light tracking-wide sm:text-3xl">Welcome to MITCH</motion.p>
+            <motion.h1 variants={item} className="mt-4 text-5xl font-bold leading-[0.95] sm:text-7xl xl:text-8xl">Mitch Makeup Studio</motion.h1>
             <motion.p variants={item} className="mt-8 max-w-xl leading-relaxed text-white/90">Bridal, soft glam and full glam, built around your features, your skin and the moment you are dressing for. Makeup that lasts all day.</motion.p>
             <motion.div variants={item} className="mt-8 flex flex-wrap gap-4">
               <Button href="#booking">Book an appointment</Button>
